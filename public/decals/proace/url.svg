@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200mm" height="30mm" viewBox="0 0 200 30">
+  <style>
+    .label { font-family: 'JetBrains Mono', 'Courier New', Courier, monospace; font-weight: 700; font-size: 14px; fill: #000000; letter-spacing: 0.3px; }
+  </style>
+  <text x="100" y="20" text-anchor="middle" class="label">mariustrolsrudolsen.no/p</text>
+</svg>

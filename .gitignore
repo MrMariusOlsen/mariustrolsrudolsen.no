@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# lokale skjermbilder og reference-materiale
+Skjermbilde*.png
+/reference/
+/docs/
+/.claude/

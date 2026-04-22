@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250mm" height="40mm" viewBox="0 0 250 40">
+  <style>
+    .spec { font-family: 'JetBrains Mono', 'SF Mono', 'Menlo', monospace; font-weight: 700; font-size: 14px; fill: #000000; letter-spacing: 2px; }
+  </style>
+  <text x="125" y="26" text-anchor="middle" class="spec">LEIEBIL LOKALT · 280 KM · 6,1 M³</text>
+</svg>
